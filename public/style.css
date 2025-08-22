@@ -1,0 +1,58 @@
+body {
+  font-family: Arial;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;
+  text-align: center;
+  background-color: #000000;
+}
+
+.agas{
+  color: #ffffff;
+}
+
+input,
+button {
+  margin: 5px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  margin: 10px 0;
+}
+
+
+.criar {
+  border: solid 1px blue;
+  border-radius: 20px;
+  color: white;
+  background-color: blue;
+  transition: background-color 0.5s ease, color 0.5s ease, transform 0.5s ease;
+}
+
+.criar:hover {
+  background-color: white;
+  color: blue;
+  transform: scale(1.2);
+}
+
+#userList li {
+  color: #ffffff;
+}
+
+#userList li strong {
+  color: #ffffff;
+}
+
+
+.container {
+  max-width: 600px;
+  width: 100%;
+}
